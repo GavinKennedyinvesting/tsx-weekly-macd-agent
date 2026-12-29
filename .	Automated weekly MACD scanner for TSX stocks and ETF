@@ -1,0 +1,26 @@
+name: TSX Weekly MACD Scanner
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  weekly-macd-scan:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository files
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Confirm scanner environment
+        run: |
+          echo "TSX Weekly MACD Agent"
+          echo "Cloud environment is ready"
+          python --version
