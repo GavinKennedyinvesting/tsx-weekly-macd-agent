@@ -1,0 +1,11 @@
+Symbol,Description,Price,Price - Currency,"Price change %, 1 day","Volume, 1 day","Relative volume, 1 day",Market capitalization,Market capitalization - Currency,Price to earnings ratio,"Earnings per share diluted, Trailing 12 months","Earnings per share diluted, Trailing 12 months - Currency","Earnings per share diluted growth %, TTM YoY","Dividend yield %, Trailing 12 months",Sector,Analyst rating
+KKR,KKR & Co Inc Shs Unsponsored Canadian Depository Receipt Hedged Reg S,20.1,CAD,0.3494757863205206,268,0.06550965534099243,120361331349.99281,CAD,28.494471222001703,0.7054,CAD,46.74433118369045,0.825621567648527,Finance,No rating
+SOCG,Societe Generale SA Unsponsored Canadian Depository Receipt Hedged Reg S,13.07,CAD,1.2393493415956633,3,0.1,77684290230.74977,CAD,,,,,,Finance,No rating
+HNDA,"Honda Motor Co., Ltd. Sponsored Canadian Depository Receipt Hedged Reg",13.3,CAD,-2.133922001471664,1827,3.4953127989286394,64723074656.45624,CAD,,,,,,Consumer durables,No rating
+SIKA,Sika AG Sponsored Canadian Depository Receipt Hedged Reg S,9.06,CAD,0.44345898004435613,0,0,52052313521.8087,CAD,,,,,,Process industries,No rating
+CU.PR.K,Canadian Utilities Limited Cum Pfd Registered Shs Series -JJ-,24.75,CAD,1.2269938650306778,1650,0.2165070200761055,15103586968,CAD,169.40451745379875,0.1461,CAD,-92.56488549618321,3.33489630297565,Utilities,No rating
+DFY,Definity Financial Corp.,73.66,CAD,0.4226312201772356,29431,0.20556896244634817,8919359703,CAD,37.11205159209996,1.9848,CAD,-50.642826946509835,1.13496932515337,Finance,Buy
+NEO,"Neo Performance Materials, Inc.",30.15,CAD,6.199365973934476,700,0.09786240545792615,1296283020,CAD,139.00414937759334,0.2169,CAD,,1.42857142857143,Non-energy minerals,Strong buy
+NEO,"Neo Performance Materials, Inc.",29.65,CAD,5.892857142857138,206172,0.5599213505116563,1296283020,CAD,136.6989396035039,0.2169,CAD,,1.42857142857143,Non-energy minerals,Strong buy
+LGD,Liberty Gold Corp,2.155,CAD,-2.0454545454545623,21700,0.13807066291097497,1217093361,CAD,60.70422535211267,0.0355,CAD,,0,Non-energy minerals,Strong buy
+LGD,Liberty Gold Corp,2.16,CAD,-1.8181818181818195,590803,0.30050164395130596,1217093361,CAD,60.84507042253522,0.0355,CAD,,0,Non-energy minerals,Strong buy
